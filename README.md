@@ -17,7 +17,7 @@ A curated collection of production-ready Machine Learning projects—covering ev
 
 | # | Project Name | Problem Type | Core Algorithm | Source Code | Live Demo |
 | :-: | :--- | :--- | :--- | :-: | :-: |
-| **01** | **YouTube Video Views Predictor** | Regression | Linear Regression | [📁 Code](./YouTube-Video-Views-Predictor) | [🚀 Live App](YOUR_STREAMLIT_LINK_HERE) |
+| **01** | **YouTube Video Views Predictor** | Regression | Linear Regression | [📁 Code](./YouTube-Video-Views-Predictor) | [🚀 Live App](https://youtube-views-predictor.streamlit.app/) |
 | **02** | *Next Project (Coming Soon)* | *Classification* | *Logistic Regression* | *Soon* | *In Progress* |
 
 ---
