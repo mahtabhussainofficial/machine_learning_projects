@@ -2,7 +2,9 @@
 
 # 🎬 YouTube Video Views Predictor
 
-[![Streamlit App](https://streamlit.io)](https://youtube-views-predictor.streamlit.app/)
+**`🎈 Streamlit App`** • **`📈 Linear Regression`** • **`🐍 Python`**
+
+👉 **[Click Here to Open Live Web App](https://streamlit.app)**
 
 An interactive Machine Learning web application that predicts a YouTube video's **first 24-hour views** based on video duration and thumbnail attractiveness.
 
