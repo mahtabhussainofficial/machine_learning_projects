@@ -1,62 +1,33 @@
 <div align="center">
 
-# 🎬 YouTube Video Views Predictor
+# 🤖 End-to-End Machine Learning Portfolio
 
-[![Streamlit App](https://streamlit.io)](https://youtube-views-predictor.streamlit.app/)
+**`🐍 Python`** • **`🧠 Scikit-Learn`** • **`🎈 Streamlit`** • **`🐼 Pandas`** • **`🔢 NumPy`**
 
-An interactive Machine Learning web application that predicts a YouTube video's **first 24-hour views** based on video duration and thumbnail attractiveness.
+A curated collection of production-ready Machine Learning projects—covering everything from **data preprocessing and model training** to **live cloud deployment**.
 
 </div>
 
 ---
 
-## 📌 Overview
-Content creators often struggle to estimate how structural factors impact early video reach. This project uses a **Multiple Linear Regression** model to forecast expected 24-hour views and provides actionable feedback on thumbnail quality.
+## 📂 Live Projects Directory
 
-### ✨ Key Features
-* **Real-Time Prediction:** Instant view estimation using interactive sliders.
-* **Actionable Insights:** Smart feedback system advising creators on thumbnail optimization.
-* **Lightweight & Fast:** Pre-trained serialized model (`Joblib`) for zero-latency predictions.
-
----
-
-## 🧠 Model & Tech Stack
-* **Algorithm:** Linear Regression (Minimizing Mean Squared Error Cost Function J(w,b))
-* **Input Features:**
-  * `video_length_mins`: Duration of the video (2 to 30 minutes)
-  * `thumbnail_score`: Subjective attractiveness rating (1 to 10 scale)
-* **Target Variable:** `views_k` (First 24-hour views in thousands)
-* **Tools Used:** Python, Pandas, NumPy, Scikit-Learn, Joblib, Streamlit
+| # | Project Name | Problem Type | Core Algorithm | Source Code | Live Demo |
+| :-: | :--- | :--- | :--- | :-: | :-: |
+| **01** | **YouTube Video Views Predictor** | Regression | Linear Regression | [📁 Code](./YouTube-Video-Views-Predictor) | [🚀 Live App](https://streamlit.app) |
+| **02** | *Next Project (Coming Soon)* | *Classification* | *Logistic Regression* | *Soon* | *In Progress* |
 
 ---
 
-## 📂 Project Structure
-```text
-YouTube-Video-Views-Predictor/
-├── app.py                # Streamlit frontend web application
-├── train.py              # Model training, cost evaluation & serialization script
-├── youtube_model.pkl     # Saved Linear Regression model
-├── requirements.txt      # Python dependencies for deployment
-└── README.md             # Project documentation
-```
+## 🛠️ Standard ML Workflow Used
+Every project in this repository follows an end-to-end ML Engineering lifecycle:
+1. **Data Processing & Feature Engineering:** Cleaning raw data and selecting impactful features.
+2. **Model Training & Evaluation:** Training models using `Scikit-Learn` and validating with metrics like MSE, MAE, and $R^2$.
+3. **Model Serialization:** Exporting trained models via `Joblib` for fast inference.
+4. **Web App & Deployment:** Building interactive UIs with `Streamlit` and deploying live on Streamlit Community Cloud.
 
 ---
 
-## 🚀 Run Locally
-
-1. **Navigate to the project folder:**
-   ```bash
-   cd YouTube-Video-Views-Predictor
-   ```
-2. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. **Train the model (optional, `.pkl` is already included):**
-   ```bash
-   python train.py
-   ```
-4. **Launch the web app:**
-   ```bash
-   streamlit run app.py
-   ```
+<div align="center">
+  <b>Built with 💻 by <a href="https://github.com">Mahtab Hussain</a></b>
+</div>
